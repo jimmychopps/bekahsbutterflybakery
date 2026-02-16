@@ -1,0 +1,118 @@
+/* === Butterfly Bakery Theme === */
+
+:root {
+  /* Colors */
+  --color-primary: #b76ea0;       /* Soft pink-purple */
+  --color-purple: #8e6aad;        /* Lavender purple */
+  --color-purple-dark: #5c3d6e;   /* Deep purple for footer */
+  --color-pink-light: #fdf0f5;    /* Very light pink bg */
+  --color-lavender-light: #f3eef8;/* Very light lavender bg */
+  --color-gold: #d4a853;          /* Gold accent */
+  --color-gold-light: #fdf6e3;    /* Light gold bg */
+  --color-gold-dark: #9a7630;     /* Dark gold text */
+  --color-text: #3d2e4a;          /* Dark purple-gray */
+  --color-text-light: #6b5a7a;    /* Medium gray-purple */
+  --color-bg: #faf8fc;            /* Page background */
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* === Shared Utility Classes === */
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-container h2 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+  background: var(--color-purple);
+  border-color: var(--color-purple);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.btn-lg {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+}
+
+/* Scroll to top on navigation */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,131 @@
+.about-page .page-header {
+  background: linear-gradient(135deg, var(--color-pink-light), var(--color-lavender-light));
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.about-page .page-header h1 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-page .page-header p {
+  color: var(--color-text-light);
+  font-size: 1.1rem;
+}
+
+.about-content {
+  padding: 4rem 1.5rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.photo-placeholder {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: linear-gradient(135deg, var(--color-pink-light), var(--color-lavender-light));
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.photo-placeholder span {
+  font-size: 4rem;
+}
+
+.photo-placeholder p {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 1.2rem;
+}
+
+.about-text h2 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+/* Values Section */
+.about-values {
+  padding: 4rem 1.5rem;
+  background: var(--color-bg);
+  text-align: center;
+}
+
+.about-values h2 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.value-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.value-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.value-card h3 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.value-card p {
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+/* CTA */
+.about-cta {
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.about-cta h2 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-placeholder {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}

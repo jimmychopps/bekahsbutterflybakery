@@ -1,0 +1,10 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f3eef8" rx="20"/>
+  
+  <!-- Emoji Icon -->
+  <text x="200" y="130" font-size="80" text-anchor="middle" dominant-baseline="middle">🎨</text>
+  
+  <!-- Label -->
+  <text x="200" y="220" font-size="24" font-family="Arial, sans-serif" text-anchor="middle" fill="#333333" font-weight="bold">Custom Cakes</text>
+</svg>
